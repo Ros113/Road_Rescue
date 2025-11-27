@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "536363987729",
+    "firebase_url": "https://road-rescue-94fb7-default-rtdb.firebaseio.com",
+    "project_id": "road-rescue-94fb7",
+    "storage_bucket": "road-rescue-94fb7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536363987729:android:093e5a0b07058a7b0112b0",
+        "android_client_info": {
+          "package_name": "com.example.roadrescue"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "536363987729-b8s3v4gp9nceiq2u52ba5rq25if1b81f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.roadrescue",
+            "certificate_hash": "84c764b3c40ff10abca80c3c3482764c405458d5"
+          }
+        },
+        {
+          "client_id": "536363987729-18lsmf48nf8jqna44k1m1sv89b2r7ci9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmtO9I6agI2sSGVZvnuDsUS_77UGEx0Qc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "536363987729-18lsmf48nf8jqna44k1m1sv89b2r7ci9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

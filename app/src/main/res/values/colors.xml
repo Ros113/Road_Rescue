@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_blue">#0F172A</color>
+    <color name="medium_blue">#2A3042</color>
+    <color name="red">#B22222</color>
+    <color name="teal">#4ECDC4</color>
+    <color name="light_teal">#7EEAE2</color>
+    
+    <!-- Additional colors for RoadRescue app -->
+    <color name="primary">#1A2642</color>
+    <color name="primary_dark">#0F1729</color>
+    <color name="accent">#E94545</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="medium_gray">#E0E0E0</color>
+    <color name="dark_gray">#757575</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="towing_bg">#FFEBEB</color>
+    <color name="flat_tire_bg">#E6F2FF</color>
+    <color name="fuel_bg">#E6FFE9</color>
+    <color name="battery_bg">#FFF8E6</color>
+    <color name="available_green">#4CAF50</color>
+    <color name="mint_green">#D4F8F0</color>
+    <color name="facebook_blue">#3B5998</color>
+    <color name="google_blue">#4285F4</color>
+    <color name="accent_light">#EF4444</color>
+</resources>

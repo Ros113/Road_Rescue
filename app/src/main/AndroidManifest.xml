@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission
+        android:name="android.permission.ACCESS_BACKGROUND_LOCATION"
+        tools:targetApi="q" />
+
+    <application
+        android:name=".RoadRescueApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/rod"
+        android:label="Road Rescue"
+        android:roundIcon="@drawable/rod"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RoadRescue"
+        tools:targetApi="31">
+
+        <!-- Firebase Messaging Service -->
+        <service
+            android:name=".services.FirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".services.LiveLocationService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="road_rescue_channel" />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+
+        <!-- Activities -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.RoadRescue.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".OnboardingActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".LoginActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".RegisterActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ForgotPasswordActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".HomeActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ProfileSettingsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".EditProfileActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".EmergencyServicesActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ServicesActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".MechanicServiceActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".HistoryActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".BookingActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".PaymentActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".PaymentConfirmationActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".LiveTrackingActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".FeedbackActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".NotificationActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".WalletActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".OtpVerificationActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".MyVehicleActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AboutActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ContactSupportActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".HelpFaqActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".TermsPrivacyActivity" android:exported="false" android:screenOrientation="portrait" />
+
+    </application>
+</manifest>

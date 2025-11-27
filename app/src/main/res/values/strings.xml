@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Road Rescue</string>
+    <string name="emergency_roadside_assistance">Emergency Roadside Assistance</string>
+    <string name="your_trusted_partner">Your Trusted Partner on the Road</string>
+    <string name="default_web_client_id">536363987729-18lsmf48nf8jqna44k1m1sv89b2r7ci9.apps.googleusercontent.com</string>
+    <string name="default_notification_channel_id">road_rescue_channel</string>
+    
+    <!-- TODO: Replace with your Google Maps API Key -->
+    <string name="google_maps_key">AIzaSyCL5kVQO58W21linbGSF4X8ZLUnCVJmEEc</string>
+    
+    <!-- TODO: Replace with your Razorpay API Key -->
+    <string name="razorpay_api_key">rzp_test_Rk1ajrTJ4diWEv</string>
+    
+    <!-- TODO: Replace with your Cloudinary credentials from https://cloudinary.com/console -->
+    <string name="cloudinary_cloud_name"> dccsftxjr</string>
+    <string name="cloudinary_api_key">375959156972532</string>
+    <string name="cloudinary_api_secret">kYs_Um8ciW7dEb3okdiKTom3Kk4</string>
+</resources>
